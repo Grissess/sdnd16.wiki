@@ -12,13 +12,14 @@ The problem originally posed was this:
 
 ## The current status of the project is as follows:
 * Topology files can be read into a graph representation
-* Shortest paths (and next shortest path) can be computed.
+* Shortest paths (and next shortest path) can be computed.(Bugs remain)
 * These paths can be stored in a database (currently hosted on a Virtual Machine on COSI Phoenix)
 * A command line interface allows for a user to control this process and interact with the database.
 
 These comprise our midterm goals, making this project officially past the first major version.
 
 ## Further goals:
+* Debug second shortest paths generation
 * Parallelism of computation
 * Increased usability
 * Dynamic recomputing of shortest paths as necessary.
