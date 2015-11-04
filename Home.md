@@ -1,5 +1,5 @@
 # CS350 Project: Internet Routes Controlling Application	
-Team 5 Members: David Josephs(L), Graham Northup, Killian Coddington :100:, Michael Fulton
+Team 5 Members: David Josephs(L), Graham Northup, Killian Coddington , Michael Fulton
 
 The problem originally posed was this:
 > Take as input a file containing a network topology and compute the shortest path between each pair of 
