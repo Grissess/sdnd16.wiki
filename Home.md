@@ -27,5 +27,4 @@ These comprise our midterm goals, making this project officially past the first 
 The documentation of the Go packages written for this project reside at:
 * [database](https://godoc.org/github.com/Grissess/sdnd16/database)
 * [interface](https://godoc.org/github.com/Grissess/sdnd16/interface)
-* [network](https://godoc.org/github.com/Grissess/sdnd16/network)
 * [reader](https://godoc.org/github.com/Grissess/sdnd16/reader)
