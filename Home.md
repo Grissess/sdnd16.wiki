@@ -1,7 +1,7 @@
-# Welcome to the Wiki for CS350-Team 5's Project.
-Team Members: David Josephs(L), Graham Northup, Killian Coddington, Michael Fulton
+# CS350 Project: Internet Routes Controlling Application	
+Team 5 Members: David Josephs(L), Graham Northup, Killian Coddington :100:, Michael Fulton
 
-The problem originally posed to us was this:
+The problem originally posed was this:
 > Take as input a file containing a network topology and compute the shortest path between each pair of 
 > nodes, along with another short path relying on different edges (as best as possible), store these paths in a database.
 
@@ -15,6 +15,8 @@ The problem originally posed to us was this:
 * Shortest paths (and next shortest path) can be computed.
 * These paths can be stored in a database (currently hosted on a Virtual Machine on COSI Phoenix)
 * A command line interface allows for a user to control this process and interact with the database.
+
+These comprise our midterm goals, making this project officially past the first major version.
 
 ## Further goals:
 * Parallelism of computation
