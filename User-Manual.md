@@ -42,9 +42,9 @@ Set the logfile to /var/log/redis_6379.log
 Set the dir to /var/redis/6379 (very important step!) 
 
 Finally add the new Redis init script to all the default runlevels using the following command:
-'sudo update-rc.d redis_6379 defaults'
+`sudo update-rc.d redis_6379 defaults`
 You are done! Now you can try running your instance with:
-'/etc/init.d/redis_6379 start'
+`/etc/init.d/redis_6379 start`
 
 This was created by using the official redis quick start guide which can be found at this link, http://redis.io/topics/quickstart.
 
