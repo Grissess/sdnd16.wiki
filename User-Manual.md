@@ -28,16 +28,23 @@ To create a server to be accessed not only no your machine follow these steps. M
 Run this command to copy a template file into /etc/redis sudo cp redis.conf /etc/redis/6379.conf. Create a directory inside /var/redis that will work as data and working directory for your working Redis instance name it the name of your port. 
 
 Edit the configuration file, making sure to perform the following changes:
+
 Set daemonize to yes (by default it is set to no). 
+
 Set the pidfile to /var/run/redis_6379.pid (modify the port if needed). 
+
 Change the port accordingly. In our example it is not needed as the default port is already 6379. 
+
 Set your preferred loglevel. 
+
 Set the logfile to /var/log/redis_6379.log 
+
 Set the dir to /var/redis/6379 (very important step!) 
+
 Finally add the new Redis init script to all the default runlevels using the following command:
-sudo update-rc.d redis_6379 defaults
+'sudo update-rc.d redis_6379 defaults'
 You are done! Now you can try running your instance with:
-/etc/init.d/redis_6379 start
+'/etc/init.d/redis_6379 start'
 
 This was created by using the official redis quick start guide which can be found at this link, http://redis.io/topics/quickstart.
 
