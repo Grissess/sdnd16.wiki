@@ -21,25 +21,25 @@ At this point, we need to build the code. You could build any of the test cases 
 `go install src/github.com/Grissess/sdnd16/client/client.go`
 
 ## Setting Up A Redis Database
- Download and compile and install Redis. Use redis-server to start a local instance of the redis server, and use redis-cli to talk to the redis server using the command line. To check if the redis server is working by typing redis-cli ping. It will return PONG if it is running. To save your data base use redis-cli shutdown to save the server.
+ Download, compile, and install Redis. Use `redis-server` to start a local instance of the redis server, and use `redis-cli` to talk to the redis server using the command line. To check if the redis server is working by typing `redis-cli ping`. It will return PONG if it is running. To save your data base use `redis-cli shutdown` to save the server.
 
-To create a server to be accessed not only no your machine follow these steps. Make sure that the redis server and cli exicutables are  in /usr/local/bin . Also create a directory to store your config files and data, /etc/redis /var/redis. Copy the init script that you'll find in the Redis distribution under the utils directory into /etc/init.d. We suggest calling it with the name of the port where you are running this instance of Redis. Make sure to modify the REDISPORT according to the port you are using. The pid file path and the configuration file name depend on the port number. 
+To create a server to be accessed not only no your machine follow these steps. Make sure that the redis server and cli executables are  in `/usr/local/bin` . Also create a directory to store your config files and data, `/etc/redis /var/redis`. Copy the init script that you'll find in the Redis distribution under the utils directory into `/etc/init.d`. We suggest calling it with the name of the port where you are running this instance of Redis. Make sure to modify the REDISPORT according to the port you are using. The pid file path and the configuration file name depend on the port number. 
 
-Run this command to copy a template file into /etc/redis sudo cp redis.conf /etc/redis/6379.conf. Create a directory inside /var/redis that will work as data and working directory for your working Redis instance name it the name of your port. 
+Run this command to copy a template file into `/etc/redis` using `sudo cp redis.conf /etc/redis/6379.conf`. Create a directory inside `/var/redis` that will work as data and working directory for your working Redis instance name it the name of your port. 
 
 Edit the configuration file, making sure to perform the following changes:
 
 Set daemonize to yes (by default it is set to no). 
 
-Set the pidfile to /var/run/redis_6379.pid (modify the port if needed). 
+Set the pidfile to `/var/run/redis_6379.pid` (modify the port if needed). 
 
 Change the port accordingly. In our example it is not needed as the default port is already 6379. 
 
 Set your preferred loglevel. 
 
-Set the logfile to /var/log/redis_6379.log 
+Set the logfile to `/var/log/redis_6379.log` 
 
-Set the dir to /var/redis/6379 (very important step!) 
+Set the dir to `/var/redis/6379` (very important step!) 
 
 Finally add the new Redis init script to all the default runlevels using the following command:
 `sudo update-rc.d redis_6379 defaults`
