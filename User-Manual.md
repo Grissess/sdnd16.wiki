@@ -42,12 +42,13 @@ where src is the label for the source node, dst is the label for the destination
 
 For example, 
 `1    2    3` describes an edge from nodes 1 to 2 with a weight or cost of 3.
+
 `purple    red    1.5` describes an edge from nodes purple to red with a weight or cost of 1.5
 
 Since graphs are undirected, each path should only be entered once.  
 
 ## Running the Client
-To run the client, use 'go run $PATH_TO_CLIENT/client.go'
+To run the client, use `go run $PATH_TO_CLIENT/client.go`
 
 ## Notes And Troubleshooting.
 If you need any help of any kind, please email fultonms@clarkson.edu, or submit an issue on this repository.
