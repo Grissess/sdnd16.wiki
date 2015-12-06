@@ -4,22 +4,6 @@ The first thing you need to do is install golang.  A guide for this can be found
 
 Once you complete this tutorial, you should have a workspace directory for go, pointed to by `$GOPATH`.  This directory should contain a src/, bin/, and pkg/.  If they are not there, create them. Once golang is installed and you have this directory, with `$GOPATH` pointing to it, and `$GOBIN` pointing to the /bin directory within it, you are ready for the next step.
 
-## Acquiring This Code
-Golang has a command-line tool 'go'. To acquire the necessary code, you're going to need to use `go get` which downloads and install packages and their dependencies.  You'll need to run three of these:
-
-`go get github.com/garyburd/redigo/redis`
-
-`go get github.com/gyuho/goraph/graph`
-
-`go get github.com/Grissess/sdnd16/`
-
-Once you have done this, you should have the necessary code in your /src directory.
-
-## Building The Project
-At this point, we need to build the code. You could build any of the test cases you wanted, but this guide will show building the client.  You can do this by running 
-
-`go install src/github.com/Grissess/sdnd16/client/client.go`
-
 ## Setting Up A Redis Database
  Download, compile, and install Redis. Use `redis-server` to start a local instance of the redis server, and use `redis-cli` to talk to the redis server using the command line. To check if the redis server is working by typing `redis-cli ping`. It will return PONG if it is running. To save your data base use `redis-cli shutdown` to save the server.
 
@@ -47,6 +31,10 @@ You are done! Now you can try running your instance with:
 `/etc/init.d/redis_6379 start`
 
 This was created by using the official redis quick start guide which can be found at this link, http://redis.io/topics/quickstart.
+
+## Installing The Code
+
+Assuming that your golang install is correct and you have set up a redis database, you should now be able to install the project.  Download the file 'install.sh' from this repository (available on the topmost level), and run it in your terminal using './install.sh'  The install will take some time, but once it is complete, you will be able to run the client in all its glory.
 
 ## Writing A Topology File
 To use the client, you're going to need a topology file.  You can write one of these very easily yourself. Simply write a text file with the following form describing each edge:`src    dst    cost`
