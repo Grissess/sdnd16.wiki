@@ -41,6 +41,7 @@ To use the client, you're going to need a topology file.  You can write one of t
 where src is the label for the source node, dst is the label for the destination (both strings of any kind), and cost is a positive integer representing a cost, with tabs separating them all.
 
 For example, 
+
 `1    2    3` describes an edge from nodes 1 to 2 with a weight or cost of 3.
 
 `purple    red    1.5` describes an edge from nodes purple to red with a weight or cost of 1.5
