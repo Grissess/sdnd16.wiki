@@ -52,14 +52,14 @@ This was created by using the official redis quick start guide which can be foun
 To use the client, you're going to need a topology file.  You can write one of these very easily yourself. Simply write a text file with the following form describing each edge:`src    dst    cost`
 where src is the label for the source node, dst is the label for the destination (both strings of any kind), and cost is a positive integer representing a cost, with tabs separating them all.
 
+For example, 
+'1    2    3' describes an edge from nodes 1 to 2 with a weight or cost of 3.
+'purple    red    1.5' describes an edge from nodes purple to red with a weight or cost of 1.5
+
+Since graphs are undirected, each path should only be entered once.  
+
 ## Running the Client
-To run the built client, run `./bin/client`
-
-You will be given two options: store or grab.  Storing is the process of putting a topology into the database, grab allows you to get information from a topology you have stored in the database. 
-
-When storing, you be asked for a file name for a topology file,  a name for this database record, and a ip address and port number for a database.  To store a topology, enter the name of the file containing it, give a memorable name, and the ip address and port of your redis database (on localhost if that's where your database is).
-
-When grabbing, you will be asked for the name of a topology record in the database, and the address/port number for the database it is stored on.  After this, you will be asked for the labels of two nodes, and you will then be responded to with the shortest path between these two nodes, and the total cost.  This process will then loop until `Ctrl+C`'d.
+To run the client, use 'go run $PATH_TO_CLIENT/client.go'
 
 ## Notes And Troubleshooting.
-Further functionality will be added soon, and this document will be updated.  If you need any help of any kind, please email fultonms@clarkson.edu, or submit an issue on this repository.
+If you need any help of any kind, please email fultonms@clarkson.edu, or submit an issue on this repository.
