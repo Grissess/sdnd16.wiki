@@ -34,15 +34,15 @@ This was created by using the official redis quick start guide which can be foun
 
 ## Installing The Code
 
-Assuming that your golang install is correct and you have set up a redis database, you should now be able to install the project.  Download the file 'install.sh' from this repository (available on the topmost level), and run it in your terminal using './install.sh'  The install will take some time, but once it is complete, you will be able to run the client in all its glory.
+Assuming that your golang install is correct and you have set up a redis database, you should now be able to install the project.  Download the file `install.sh` from this repository (available on the topmost level), and run it in your terminal using `./install.sh`  The install will take some time, but once it is complete, you will be able to run the client in all its glory.
 
 ## Writing A Topology File
 To use the client, you're going to need a topology file.  You can write one of these very easily yourself. Simply write a text file with the following form describing each edge:`src    dst    cost`
 where src is the label for the source node, dst is the label for the destination (both strings of any kind), and cost is a positive integer representing a cost, with tabs separating them all.
 
 For example, 
-'1    2    3' describes an edge from nodes 1 to 2 with a weight or cost of 3.
-'purple    red    1.5' describes an edge from nodes purple to red with a weight or cost of 1.5
+`1    2    3` describes an edge from nodes 1 to 2 with a weight or cost of 3.
+`purple    red    1.5` describes an edge from nodes purple to red with a weight or cost of 1.5
 
 Since graphs are undirected, each path should only be entered once.  
 
