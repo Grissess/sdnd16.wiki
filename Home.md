@@ -12,7 +12,7 @@ The problem originally posed was this:
 
 ## The current status of the project is as follows:
 * Topology files can be read into a graph representation
-* Shortest paths (and next shortest path) can be computed.(Bugs remain)
+* Shortest paths (and next shortest path) can be computed. (Bugs remain)
 * These paths can be stored in a database (currently hosted on a Virtual Machine on COSI Phoenix)
 * A command line interface allows for a user to control this process and interact with the database.
 
