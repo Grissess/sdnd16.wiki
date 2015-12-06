@@ -5,4 +5,4 @@
 * [utils](https://godoc.org/github.com/Grissess/sdnd16/utils)
 * [webintf](https://godoc.org/github.com/Grisses/sdnd16/webintf)
 * [graph (package from gonum)](https://godoc.org/github.com/gonum/graph)
-* [colors (package from fatih)](https://godoc.org/github.com/fatih/colors)
+* [color (package from fatih)](https://godoc.org/github.com/fatih/color)
