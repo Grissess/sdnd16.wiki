@@ -9,7 +9,7 @@ Once you complete this tutorial, you should have a workspace directory for go, p
 
 To create a server to be accessed not only no your machine follow these steps. Make sure that the redis server and cli executables are  in `/usr/local/bin` . Also create a directory to store your config files and data, `/etc/redis /var/redis`. Copy the init script that you'll find in the Redis distribution under the utils directory into `/etc/init.d`. We suggest calling it with the name of the port where you are running this instance of redis. Make sure to modify the REDISPORT according to the port you are using. The pid file path and the configuration file name depend on the port number. 
 
-Run this command to copy a template file into `/etc/redis` using `sudo cp redis.conf /etc/redis/6379.conf`. Create a directory inside `/var/redis` that will work as data and working directory for your working Redis instance name it the name of your port. 
+Run this command to copy a template file into `/etc/redis` using `sudo cp redis.conf /etc/redis/6379.conf`. Create a directory inside `/var/redis` that will work as data and working directory for your working redis instance name it the name of your port. 
 
 Edit the configuration file, making sure to perform the following changes:
 
