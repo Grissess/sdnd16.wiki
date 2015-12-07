@@ -8,4 +8,4 @@ We use redis' hashmap data structure to store information about a given network 
 
 All storage and retrieval of information for a given topology is accomplished through simple calls with HSET and HGET.
 
-Information about all of the topologies in a given database is stored in a Redis set named `{topologies}` entries in this set are topologies present in this database. This list is kept up to date when adding and removing topologies from a database through supported means (our Routes Controlling application).
+Information about all of the topologies in a given database is stored in a redis set named `{topologies}` entries in this set are topologies present in this database. This list is kept up to date when adding and removing topologies from a database through supported means (our Routes Controlling application).
