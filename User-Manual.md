@@ -33,8 +33,7 @@ You are done! Now you can try running your instance with:
 This was created by using the official redis quick start guide which can be found at this link, http://redis.io/topics/quickstart.
 
 ## Installing The Code
-
-Assuming that your golang install is correct and you have set up a redis database, you should now be able to install the project.  Download the file `install.sh` from this repository (available on the topmost level), and run it in your terminal using `./install.sh`  The install will take some time, but once it is complete, you will be able to run the client in all its glory. If you are not on a platform that supports shell scripts of this file type you may read this file and use its contents as a set of instructions/list to install the appropriate packages necessary to build this project.
+Assuming that your golang install is correct and you have set up a redis database, you will need to install one more thing before running our code, dot a program for visualizing graphs. Dot may be found at http://www.graphviz.org/ for all platforms, alternatively packages for dot are available on most linux distributions. Once you have dot you may download the file `install.sh` from this repository (available on the topmost level), and run it in your terminal using `./install.sh`  The install will take some time, but once it is complete, you will be able to run the client in all its glory. If you are not on a platform that supports shell scripts of this file type you may read this file and use its contents as a set of instructions/list to install the appropriate packages necessary to build this project.
 
 ## Writing A Topology File
 To use the client, you're going to need a topology file.  You can write one of these very easily yourself. Simply write a text file with the following form describing each edge:`src    dst    cost`
@@ -52,7 +51,13 @@ Since graphs are undirected, each path should only be entered once.
 To run the client, use `go run $PATH_TO_CLIENT/client.go`. Using the client (a command line utility) should be fairly straight forward as you will be prompted for all interactions. First you are asked for a databases ip address and port (redis' default is 6379). Next you will enter a topology name if it is present in the database you will be connected to it, if not you will have the option to create a new topology from a specified file with that name. After you have been connected to a database (preexisting or newly created) you will be asked if you wish to find a shortest path, if you do you will enter a source and destination node label, and if those labels are indeed in the topology the shortest path string will be returned in the format "s 1 2 3 ... d | l". In this string s is the source node label, 1 2 3 ... are the intermediate node labels, d is the destination label, and l is the length or cost of the path (sum of the weights of edges traversed on this path).
 
 ## Running the Web-Interface
-WIP
+To run the web interface use `go run $PATH_TO_WEBINTF/webintf.go DATABASE_ADDRESS`, where `DATABASE_ADDRESS` is the ip address and port of the redis database you will be using to store topology information in. If nothing is provided as a command line argument then the default database will be used, a database on a VM at COSI! Once the interface knows what ip to connect to it will run and print "Ready." once this happens you may connect to the interface by entering "localhost:8080" into your browser of choices URL bar. This will bring you to a page enumerating all topologies currently in the database.
+
+Upon selecting a specific topology you will be presented a graphical representation of the topology you selected who's nodes will be click-able.
+
+Clicking a specific node will present you with a graph will add to your page a view of the neighbors of that node in another graph, as well as links with destination nodes to compute paths using the current node as a source.
+
+The layout for the web interface cascades in a way that was initially an error linking between pages, but as a result of the utility of being able to scroll down to asses the topology and source neighbors while viewing a specific path this was kept.
 
 ## Notes And Troubleshooting.
 If you need any help of any kind, please email fultonms@clarkson.edu, or submit an issue on this repository.
