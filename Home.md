@@ -17,7 +17,7 @@ The problem originally posed was this:
 * A command line interface allows for a user to control this process and interact with the database
 * A web interface which allows for the user to explore a topology's shortest paths easily
 
-These comprise our midterm goals, making this project officially past the first major version.
+These comprise our customers last requested feature set, making this project complete (for being in the scope of a semester).
 
 ## Future goals:
 * Second shortest paths in a reliable and efficient manner
